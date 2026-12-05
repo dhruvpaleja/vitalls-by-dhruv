@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A launch ad for Vitalls Premium (concept by Dhruv Paleja)</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Vitalls Premium launched on 1 Dec. Here's an ad to sell it.">
+<meta property="og:image" content="https://dhruvpaleja.github.io/vitalls-by-dhruv/poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--p:#682DE0;--p2:#4A1CB8;--ink:#20104A;--mute:#6B6685;--lav:#F6F3FE;--lav2:#EEE9FB;--line:#e4def6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--p)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:28px;letter-spacing:-.03em;color:var(--ink)}
+.logo b{color:var(--p)}
+.by{font-size:13px;color:var(--mute)}
+.hero{background:var(--lav);padding:48px 0 56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--p);font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px}
+h1{font-weight:900;font-size:clamp(36px,5.6vw,68px);line-height:1.02;letter-spacing:-.035em;margin:18px 0 12px;max-width:940px}
+h1 em{font-style:normal;color:var(--p)}
+.lede{font-size:20px;color:var(--mute);max-width:720px;margin:0}
+.ba{display:grid;grid-template-columns:1.25fr .9fr;gap:28px;margin-top:38px;align-items:stretch}
+.card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:20px;box-shadow:0 18px 50px rgba(32,16,74,.07);display:flex;flex-direction:column}
+.lbl{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:12px;display:flex;justify-content:space-between;gap:8px}
+.lbl .now{color:var(--p)}
+.before img{width:100%;border-radius:16px;border:1px solid var(--line);filter:saturate(.9)}
+.stats{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.stat{background:var(--lav);border-radius:14px;padding:10px 14px;font-size:14px;color:var(--mute)}
+.stat b{display:block;font-size:26px;font-weight:800;color:var(--ink);line-height:1.1}
+.after{align-items:center;background:var(--ink);border-color:var(--ink)}
+.after .lbl{color:#b9a4f5;width:100%}.after .lbl .now{color:#fff}
+.phone{position:relative;width:min(300px,100%);aspect-ratio:9/16;border-radius:34px;overflow:hidden;background:#000;border:8px solid #110830;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.tagai{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;font-weight:600;padding:4px 8px;border-radius:8px}
+.snd{position:absolute;bottom:12px;right:12px;background:var(--p);color:#fff;border:0;border-radius:999px;padding:9px 14px;font:600 13px Inter,sans-serif;cursor:pointer}
+.cap{color:#d9cffb;font-size:14px;text-align:center;margin-top:12px}
+section{padding:64px 0 0}
+h2{font-weight:800;font-size:clamp(28px,3.4vw,40px);letter-spacing:-.025em;margin:0 0 10px;line-height:1.1}
+.sub{color:var(--mute);margin:0 0 26px;max-width:720px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.box{background:var(--lav);border-radius:22px;padding:22px}
+.box .n{width:36px;height:36px;border-radius:12px;background:var(--p);color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:12px}
+.box h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
+.box p{margin:0;color:var(--mute);font-size:15px}
+.hook{border:1px solid var(--line);border-radius:22px;padding:20px;background:#fff}
+.hook .who{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--p)}
+.hook q{display:block;font-weight:700;font-size:18px;line-height:1.3;margin:10px 0 8px;quotes:"\201C" "\201D"}
+.hook p{margin:0;color:var(--mute);font-size:14px}
+.offer{margin:64px 0 0;background:var(--ink);color:#fff;border-radius:32px;padding:40px;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+.offer h2{color:#fff}.offer p{color:#d9cffb;margin:0}
+.offer ul{margin:0;padding:0;list-style:none}.offer li{padding:10px 0;border-bottom:1px solid #3a2a6e;color:#efeafc}
+.offer li b{color:#b9a4f5}
+.me{display:flex;gap:16px;align-items:center;margin-top:40px;padding:24px;border:1px solid var(--line);border-radius:22px}
+.me p{margin:0;color:var(--mute)}
+footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:13px;text-align:center}
+@media(max-width:900px){.ba,.offer{grid-template-columns:1fr}.grid3,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid3,.grid4{grid-template-columns:1fr}.offer{padding:26px}}
+</style></head><body>
+<div class="wrap"><nav><span class="logo">vita<b>ll</b>s</span><span class="by">concept by Dhruv Paleja</span></nav></div>
+
+<div class="hero"><div class="wrap">
+<span class="eyebrow">Vitalls Premium and Family went live on 1 December</span>
+<h1>Your feed explains Vitalls. <em>This ad makes people want it.</em></h1>
+<p class="lede">The best reason to download Vitalls is a moment: you're sick abroad and a doctor asks for your history. So I turned that moment into a 26-second creator-style ad.</p>
+
+<div class="ba">
+<div class="card before">
+<div class="lbl"><span>Before · @vitalls.official today</span><span>text tiles</span></div>
+<img src="ig-before.jpg" alt="Vitalls Instagram grid on 5 December 2026: text-on-texture tiles">
+<div class="stats">
+<div class="stat"><b>68</b>Instagram followers</div>
+<div class="stat"><b>5</b>App Store ratings</div>
+<div class="stat"><b>~2,000</b>users (your homepage)</div>
+</div>
+</div>
+<div class="card after">
+<div class="lbl"><span class="now">After · the ad</span><span>9:16 · 26 s</span></div>
+<div class="phone">
+<video id="ad" src="ad.mp4" poster="poster.jpg" autoplay muted loop playsinline></video>
+<button class="snd" id="snd">🔊 Sound on</button>
+</div>
+<div class="cap">Hook → the product in her words → the trip trigger</div>
+</div>
+</div>
+</div></div>
+
+<div class="wrap">
+<section>
+<h2>Why this ad works for Vitalls</h2>
+<p class="sub">It sells the same promise as your homepage, but as a story instead of a feature list.</p>
+<div class="grid3">
+<div class="box"><div class="n">1</div><h3>A moment, not a feature</h3><p>"I got sick on a work trip" lands in the first two seconds. Everyone who travels for work has had that fear.</p></div>
+<div class="box"><div class="n">2</div><h3>Your promise in her words</h3><p>Scans and lab reports, one link to the doctor, and the link expires on its own. Privacy shows up without saying "encryption".</p></div>
+<div class="box"><div class="n">3</div><h3>Ends on a trigger</h3><p>"Set this up before your next trip" gives people a reason to install today, which is when Premium can start converting.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Four more hooks, ready to shoot</h2>
+<p class="sub">Each one targets a different Vitalls buyer. Same format: one creator, three 8-second beats, captions in English and Arabic.</p>
+<div class="grid4">
+<div class="hook"><span class="who">Family plan</span><q>My son's vaccine card was in a drawer in Kerala. Now it's in here.</q><p>Expat parent, school paperwork season.</p></div>
+<div class="hook"><span class="who">Moving to the UAE</span><q>New country, new doctor, zero history. Unless you bring it.</q><p>Relocation, first GP visit in Dubai.</p></div>
+<div class="hook"><span class="who">Lab trends</span><q>Three labs, three formats. Vitalls lined them up and I finally saw the trend.</q><p>Thyroid or vitamin D checks across labs.</p></div>
+<div class="hook"><span class="who">Clinics</span><q>Our patients leave with their results already in their pocket.</q><p>Clinic manager POV, for the partner side.</p></div>
+</div>
+</section>
+
+<div class="offer">
+<div>
+<h2>10 UGC ads a week, made for Vitalls' buyers</h2>
+<p>We have creators in our pipeline for every audience Vitalls needs: expat parents, frequent flyers, people managing a condition, clinic staff. You get finished ads for Reels, TikTok and Meta, cut and captioned, plus a weekly test plan so you know which hook to scale.</p>
+</div>
+<ul>
+<li><b>This ad:</b> yours free, with the raw clips</li>
+<li><b>Next:</b> the 4 hooks above as a test batch</li>
+<li><b>Then:</b> 10 ads a week, tested and scaled</li>
+<li><b>Also:</b> App Store screenshots and the Premium page</li>
+</ul>
+</div>
+
+<div class="me">
+<div><p><b style="color:var(--ink)">Dhruv Paleja</b> · 2 years editing short-form (Premiere Pro, DaVinci Resolve, CapCut, Google Flow), 5 years building web and app products, including Soul Yatri's backend (NestJS, 157 Prisma models, WhatsApp automation). Remote, can start now. <a href="https://dhruvpaleja.vercel.app">dhruvpaleja.vercel.app</a></p></div>
+</div>
+
+<footer>Unsolicited concept by Dhruv Paleja, not affiliated with Vitalls. The ad is AI-generated with Google Flow and shows an actor, not a real Vitalls user. Figures from vitalls.ai, the App Store and Instagram on 5 December 2026.</footer>
+</div>
+<script>
+const v=document.getElementById('ad'),b=document.getElementById('snd');
+b.onclick=()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}b.textContent=v.muted?'🔊 Sound on':'🔇 Mute'};
+</script>
+</body></html>
